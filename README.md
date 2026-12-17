@@ -1,15 +1,19 @@
 # Franco H. Robotti
 
-I’m an independent researcher and developer based in Córdoba, Argentina. I created [**MiniFANM**](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks), a compact neural locomotion controller for robotic edge computing.
+**Less compute for locomotion. More room for onboard intelligence.**
 
-I study how the design of a robot’s neural controller affects the time and computing power it needs to choose its next action. I use reinforcement learning and simulation to test those designs.
+I’m an independent researcher and developer in Córdoba, Argentina. I created [**MiniFANM**](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks), a compact neural locomotion controller for robotic edge computing. I use reinforcement learning and simulation to study how controller design affects the time and compute a robot needs to choose its next action.
 
-## MiniFANM on Unitree Go2
+## Featured: MiniFANM on Unitree Go2
 
-In MuJoCo simulation, MiniFANM used **88.35% fewer actor parameters on Flat** and **84.59% fewer on Rough** than the reference MLP. On Go2 Flat, median inference latency was **76.53% lower** on an NVIDIA T4, including the CPU → GPU → CPU round trip.
+[![Watch MiniFANM on Go2 Flat and Rough](https://i.ytimg.com/vi/05u0-R_fWy8/hqdefault.jpg)](https://youtu.be/05u0-R_fWy8)
 
-[Benchmarks and videos](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks) · [LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [X](https://x.com/FRANHR14)
+[Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
 
-I welcome inquiries from robot manufacturers and R&D teams about evaluation, integration and licensing.
+In MuJoCo simulation, MiniFANM used **88.35% fewer actor parameters on Flat** and **84.59% fewer on Rough** than the reference MLP. On Go2 Flat, median inference latency was **76.53% lower** on an NVIDIA T4, including CPU → GPU → CPU.
+
+[Benchmarks and test conditions](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks) · [LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [X](https://x.com/FRANHR14)
+
+MiniFANM is available for integration and licensing.
 
 *Space for Intelligence, Freedom for Innovation.*
