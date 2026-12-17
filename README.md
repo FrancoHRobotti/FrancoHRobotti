@@ -7,8 +7,8 @@ I’m an independent researcher and developer in Córdoba, Argentina. I created 
 ## Featured: MiniFANM on Unitree Go2
 
 <p>
-<a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-flat-rough.jpg" alt="Unitree Go2 Flat: MiniFANM and reference controller" width="49%"></a>
-<a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-rough.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
+<a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-flat-oblique.jpg" alt="Unitree Go2 Flat: MiniFANM and reference controller" width="49%"></a>
+<a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-rough-stairs.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
 </p>
 
 [Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
