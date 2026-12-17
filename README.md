@@ -2,7 +2,7 @@
 
 **Less compute for locomotion. More room for onboard intelligence.**
 
-I’m an independent researcher and developer in Córdoba, Argentina. I created [**MiniFANM**](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks), a compact neural locomotion controller for robotic edge computing. I use reinforcement learning and simulation to study how controller design affects the time and compute a robot needs to choose its next action.
+I’m an independent researcher and developer in Córdoba, Argentina. I created [**MiniFANM**](https://github.com/FrancoHRobotti/MiniFANM), a compact neural locomotion controller for robotic edge computing. I use reinforcement learning and simulation to study how controller design affects the time and compute a robot needs to choose its next action.
 
 ## Featured: MiniFANM on Unitree Go2
 
@@ -12,7 +12,7 @@ I’m an independent researcher and developer in Córdoba, Argentina. I created 
 
 In MuJoCo simulation, MiniFANM used **88.35% fewer actor parameters on Flat** and **84.59% fewer on Rough** than the reference MLP. On Go2 Flat, median inference latency was **76.53% lower** on an NVIDIA T4, including CPU → GPU → CPU.
 
-[Benchmarks and test conditions](https://github.com/FrancoHRobotti/MiniFANM-Benchmarks) · [LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [X](https://x.com/FRANHR14)
+[Benchmarks and test conditions](https://github.com/FrancoHRobotti/MiniFANM) · [LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [X](https://x.com/FRANHR14)
 
 MiniFANM is available for integration and licensing.
 
