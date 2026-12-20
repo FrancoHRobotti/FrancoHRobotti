@@ -9,3 +9,14 @@ I’m an independent researcher and developer in Córdoba, Argentina. I created 
 <p>
 <a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-flat-oblique.jpg" alt="Unitree Go2 Flat: MiniFANM and reference controller" width="49%"></a>
 <a href="https://youtu.be/05u0-R_fWy8"><img src="https://raw.githubusercontent.com/FrancoHRobotti/MiniFANM/main/minifanm-go2-rough-stairs-support.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
+</p>
+
+[Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
+
+In MuJoCo simulation, MiniFANM used **88.35% fewer actor parameters on Flat** and **84.59% fewer on Rough** than the reference MLP. On Go2 Flat, median inference latency was **76.53% lower** on an NVIDIA T4, including CPU → GPU → CPU.
+
+[Benchmarks and test conditions](https://github.com/FrancoHRobotti/MiniFANM) · [LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [X](https://x.com/FRANHR14)
+
+MiniFANM is available for integration and licensing.
+
+*Space for Intelligence, Freedom for Innovation.*
